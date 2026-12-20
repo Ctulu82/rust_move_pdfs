@@ -107,6 +107,10 @@ pub fn get_destination_map() -> HashMap<String, String> {
 		format!("{}__Active Interest Media/Log & Timber", BASE_PATH),
 	);
 	destination_map.insert(
+		"Military Trader ".to_string(),
+		format!("{}__Active Interest Media/Military Trader", BASE_PATH),
+	);
+	destination_map.insert(
 		"Multihull Power & Sail ".to_string(),
 		format!("{}__Active Interest Media/Multihull Power & Sail", BASE_PATH),
 	);
@@ -4136,18 +4140,18 @@ pub fn get_destination_map() -> HashMap<String, String> {
 		format!("{}__Raspberry Pi Press/The MagPi", BASE_PATH),
 	);
 
-	// Reader’s Digest Magazines Canada
+	// Reader's Digest Magazines Canada
 	destination_map.insert(
 		"More of Our Canada ".to_string(),
-		format!("{}__Reader’s Digest Magazines Canada/More of Our Canada", BASE_PATH),
+		format!("{}__Reader's Digest Magazines Canada/More of Our Canada", BASE_PATH),
 	);
 	destination_map.insert(
 		"Our Canada".to_string(),
-		format!("{}__Reader’s Digest Magazines Canada/Our Canada", BASE_PATH),
+		format!("{}__Reader's Digest Magazines Canada/Our Canada", BASE_PATH),
 	);
 	destination_map.insert(
 		"Reader's Digest CA ".to_string(),
-		format!("{}__Reader’s Digest Magazines Canada/Reader's Digest CA", BASE_PATH),
+		format!("{}__Reader's Digest Magazines Canada/Reader's Digest CA", BASE_PATH),
 	);
 
 	// Reason
